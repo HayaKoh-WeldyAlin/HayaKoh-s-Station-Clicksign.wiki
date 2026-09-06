@@ -1,1 +1,5 @@
-Welcome to the HayaKoh-s-Station-Clicksign wiki!
+HayaKoh's Station Clicksign のウィキへようこそ！
+
+ここでは当リソースパックに収録している駅名標の一覧を掲載しています。
+
+事前に収録されている駅名標のデザインについて知りたい場合はこちらでご覧ください。
