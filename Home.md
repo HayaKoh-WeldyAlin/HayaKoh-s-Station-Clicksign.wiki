@@ -1,3 +1,4 @@
+![アイコン](https://github.com/HayaKoh-WeldyAlin/HayaKoh-s-Station-Clicksign/blob/main/pack.png)
 HayaKoh's Station Clicksign のウィキへようこそ！
 
 ここでは当リソースパックに収録している駅名標の一覧を掲載しています。
